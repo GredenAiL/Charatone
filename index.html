@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CharaTone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="eyebrow">Anime Character Voice Generator</p>
+      <h1>CharaTone</h1>
+      <p class="subtitle">
+        选择一个原创二次元角色，输入一句普通的话，生成这个角色会怎么说。
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>角色卡</h2>
+
+        <div class="character-grid">
+          <button class="character-card active" data-character="tsundere">
+            <div class="avatar">🔥</div>
+            <h3>Rinaka</h3>
+            <p>傲娇优等生</p>
+            <span>Fire · Tsundere</span>
+          </button>
+
+          <button class="character-card" data-character="kuudere">
+            <div class="avatar">❄️</div>
+            <h3>Airi</h3>
+            <p>冷淡学姐</p>
+            <span>Ice · Kuudere</span>
+          </button>
+
+          <button class="character-card" data-character="chuunibyou">
+            <div class="avatar">🌙</div>
+            <h3>Yume</h3>
+            <p>中二病魔法少女</p>
+            <span>Dark · Chuunibyou</span>
+          </button>
+
+          <button class="character-card" data-character="healing">
+            <div class="avatar">🌸</div>
+            <h3>Mika</h3>
+            <p>温柔治愈系</p>
+            <span>Light · Healing</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="panel generator-panel">
+        <h2>台词生成器</h2>
+
+        <label for="inputText">输入一句普通的话</label>
+        <textarea id="inputText" placeholder="例如：今天作业好多，我有点累。"></textarea>
+
+        <button id="generateBtn" class="generate-button">Generate</button>
+
+        <div class="result-box">
+          <p class="result-label">生成结果</p>
+          <p id="outputText">选择角色并输入一句话，生成结果会出现在这里。</p>
+        </div>
+
+        <button id="copyBtn" class="copy-button">复制结果</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with HTML, CSS, and JavaScript.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

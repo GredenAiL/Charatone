@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255, 120, 200, 0.25), transparent 35%),
+    linear-gradient(135deg, #120f24, #25193f 55%, #111827);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.page {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  color: #ffb7e8;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: 56px;
+  margin: 10px 0;
+}
+
+.subtitle {
+  color: #d7d3ea;
+  font-size: 18px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.character-card {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 20px;
+  padding: 18px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border 0.2s ease;
+}
+
+.character-card:hover,
+.character-card.active {
+  transform: translateY(-5px);
+  border-color: #ff8bd8;
+  box-shadow: 0 14px 32px rgba(255, 105, 200, 0.22);
+}
+
+.avatar {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.character-card h3 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.character-card p {
+  margin: 0 0 10px;
+  color: #f5d7ff;
+}
+
+.character-card span {
+  color: #b8b3cc;
+  font-size: 14px;
+}
+
+.generator-panel label {
+  display: block;
+  margin-bottom: 8px;
+  color: #f5d7ff;
+}
+
+textarea {
+  width: 100%;
+  min-height: 130px;
+  resize: vertical;
+  border: 0;
+  border-radius: 16px;
+  padding: 16px;
+  font-size: 16px;
+  outline: none;
+  color: #20182f;
+}
+
+.generate-button,
+.copy-button {
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 18px;
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.generate-button {
+  background: linear-gradient(90deg, #ff70c8, #9b7cff);
+  color: white;
+}
+
+.copy-button {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.result-box {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.22);
+  min-height: 120px;
+}
+
+.result-label {
+  margin: 0 0 8px;
+  color: #ffb7e8;
+  font-size: 14px;
+}
+
+#outputText {
+  margin: 0;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  color: #b8b3cc;
+  margin-top: 28px;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .character-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+}
